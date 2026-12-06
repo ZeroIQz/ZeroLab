@@ -31,6 +31,7 @@
 .brand-pill {
   display: inline-flex;
   align-items: center;
+  gap: 10px;
   padding: 0 20px;
   border-right: 1px solid var(--border-hairline);
   font-family: var(--font-mono);
@@ -39,6 +40,18 @@
   letter-spacing: 0.14em;
   color: var(--text-primary);
   transition: opacity var(--transition);
+}
+
+.brand-logo {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  display: block;
+}
+
+.footer-brand {
+  padding: 0;
+  border-right: 0;
 }
 
 .brand-pill:hover {
