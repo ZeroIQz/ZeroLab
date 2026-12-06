@@ -459,6 +459,37 @@ html[dir="rtl"] .footer-heading {
   color: var(--text-primary);
 }
 
+.footer-contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  direction: ltr;
+  transition: color var(--transition);
+}
+
+.footer-contact-link:hover {
+  color: var(--text-primary);
+}
+
+.footer-contact-link svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 .footer-bottom {
   display: flex;
   flex-wrap: wrap;
