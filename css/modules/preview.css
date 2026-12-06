@@ -1,0 +1,207 @@
+/* Editorial drafting-paper Before/After diff and annotated review inspector */
+.mode-switch {
+  display: inline-flex;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-xs);
+  margin-bottom: 28px;
+  overflow: hidden;
+  background: var(--bg-surface);
+}
+
+.mode-btn {
+  padding: 10px 20px;
+  border: 0;
+  border-inline-end: 1px solid var(--border-hairline);
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: background var(--transition), color var(--transition);
+}
+
+.mode-btn:last-child {
+  border-inline-end: 0;
+}
+
+.mode-btn.is-active {
+  background: var(--bg-ink);
+  color: var(--text-inverse);
+}
+
+.diff-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--border-hairline);
+  border: 1px solid var(--border-hairline);
+}
+
+.diff-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-page);
+}
+
+.diff-card.is-after {
+  background: var(--bg-surface);
+}
+
+.diff-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 26px;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.diff-label {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.diff-pill {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: var(--radius-xs);
+  border: 1px solid transparent;
+}
+
+.diff-pill.before {
+  color: var(--tag-crit-fg);
+  border-color: var(--tag-crit-bd);
+  background: var(--tag-crit-bg);
+}
+
+.diff-pill.after {
+  color: var(--tag-ok-fg);
+  border-color: var(--tag-ok-bd);
+  background: var(--tag-ok-bg);
+}
+
+.diff-body {
+  flex: 1;
+  padding: 28px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.diff-text {
+  flex: 1;
+  font-size: 0.96rem;
+  line-height: 1.9;
+  color: var(--text-primary);
+}
+
+.diff-card.is-before .diff-text {
+  color: var(--text-secondary);
+}
+
+.diff-note {
+  padding-top: 14px;
+  min-height: 54px;
+  border-top: 1px solid var(--border-hairline);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+/* Annotated review inspector */
+.demo-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.95fr;
+  gap: 1px;
+  background: var(--border-hairline);
+  border: 1px solid var(--border-hairline);
+}
+
+.manuscript-sheet {
+  background: var(--bg-surface);
+  padding: 28px;
+}
+
+.inspector-panel {
+  background: var(--bg-page);
+  padding: 28px;
+}
+
+.sheet-meta {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.sheet-para {
+  font-size: 0.95rem;
+  line-height: 1.92;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.audit-mark {
+  display: inline;
+  padding: 2px 7px;
+  border-radius: var(--radius-xs);
+  border: 1px solid transparent;
+  font-size: 0.9rem;
+}
+
+.audit-mark.crit { background: var(--tag-crit-bg); color: var(--tag-crit-fg); border-color: var(--tag-crit-bd); }
+.audit-mark.maj { background: var(--tag-maj-bg); color: var(--tag-maj-fg); border-color: var(--tag-maj-bd); }
+.audit-mark.ok { background: var(--tag-ok-bg); color: var(--tag-ok-fg); border-color: var(--tag-ok-bd); }
+.audit-mark.is-active { box-shadow: 0 0 0 1.5px var(--bg-ink); }
+
+.tag-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.tag-btn {
+  padding: 6px 13px;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.tag-btn.is-active {
+  background: var(--bg-ink);
+  color: var(--text-inverse);
+  border-color: var(--bg-ink);
+}
+
+.badge {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: var(--radius-xs);
+  font-size: 0.72rem;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.badge.crit { background: var(--tag-crit-bg); color: var(--tag-crit-fg); }
+.badge.maj { background: var(--tag-maj-bg); color: var(--tag-maj-fg); }
+.badge.ok { background: var(--tag-ok-bg); color: var(--tag-ok-fg); }
+
+.inspector-fix {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-inline-start: 2px solid var(--bg-ink);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: 0.88rem;
+}

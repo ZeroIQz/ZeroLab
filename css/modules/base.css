@@ -1,0 +1,114 @@
+/* Base reset and optical typography for Readex Pro (EN & AR) */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-page);
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: var(--text-primary);
+  background-color: var(--bg-page);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  line-height: 1.16;
+  color: var(--text-primary);
+  letter-spacing: -0.025em;
+  font-weight: 600;
+}
+
+html[dir="rtl"] h1,
+html[dir="rtl"] h2,
+html[dir="rtl"] h3,
+html[dir="rtl"] h4 {
+  letter-spacing: 0;
+  line-height: 1.32;
+}
+
+/* Optical size reduction for Readex Pro Arabic glyphs */
+html[dir="rtl"] body {
+  font-size: 14.5px;
+  line-height: 1.72;
+}
+
+html[dir="rtl"] .hero-subtitle {
+  font-size: clamp(1.15rem, 2vw, 1.5rem);
+}
+
+html[dir="rtl"] .section-title {
+  font-size: clamp(1.38rem, 2.2vw, 1.9rem);
+  line-height: 1.36;
+}
+
+html[dir="rtl"] .hero-lead {
+  font-size: 0.92rem;
+}
+
+html[dir="rtl"] .section-lead,
+html[dir="rtl"] .diff-text,
+html[dir="rtl"] .sheet-para {
+  font-size: 0.9rem;
+}
+
+html[dir="rtl"] .card-title {
+  font-size: 0.98rem;
+}
+
+html[dir="rtl"] .card-desc,
+html[dir="rtl"] .summary-list,
+html[dir="rtl"] .check-title {
+  font-size: 0.85rem;
+}
+
+html[dir="rtl"] .btn,
+html[dir="rtl"] .mode-btn {
+  font-family: var(--font-sans);
+  letter-spacing: 0;
+  font-size: 0.84rem;
+}
+
+p {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.hidden,
+[hidden] {
+  display: none !important;
+}
