@@ -1,0 +1,209 @@
+/* Rectangular editorial buttons, orbiting craft tiles, and hairline service cells */
+@keyframes zeroSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes zeroCounterSpin {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to { transform: translate(-50%, -50%) rotate(-360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spiral-rotor,
+  .orbit-tile {
+    animation: none !important;
+  }
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 22px;
+  border-radius: var(--radius-xs);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border: 1px solid transparent;
+  transition: background var(--transition), border-color var(--transition), color var(--transition), opacity var(--transition);
+}
+
+.btn:active {
+  opacity: 0.85;
+}
+
+.btn-primary {
+  background: var(--bg-ink);
+  color: var(--text-inverse);
+}
+
+.btn-primary:hover {
+  opacity: 0.86;
+}
+
+.btn-secondary {
+  background: rgba(10, 10, 12, 0.72);
+  color: var(--text-primary);
+  border-color: var(--border-strong);
+}
+
+.btn-secondary:hover {
+  background: var(--bg-subtle);
+  border-color: var(--text-primary);
+}
+
+.btn-nav-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  border-left: 1px solid var(--border-hairline);
+  color: var(--text-secondary);
+  transition: background var(--transition), color var(--transition);
+}
+
+.btn-nav-icon:hover {
+  background: var(--bg-ink);
+  color: var(--text-inverse);
+}
+
+.btn-nav-icon svg {
+  width: 17px;
+  height: 17px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.85;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.btn-lang {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 18px;
+  border: 0;
+  border-left: 1px solid var(--border-hairline);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  font-weight: 600;
+  transition: background var(--transition), color var(--transition);
+}
+
+.btn-lang:hover {
+  background: var(--bg-ink);
+  color: var(--text-inverse);
+}
+
+.btn-nav-cta {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 20px;
+  border-left: 1px solid var(--border-hairline);
+  background: var(--bg-ink);
+  color: var(--text-inverse);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition: opacity var(--transition);
+}
+
+.btn-nav-cta:hover {
+  opacity: 0.84;
+}
+
+/* Tactile orbiting craft tiles along the spinning spiral */
+.orbit-tile {
+  position: absolute;
+  width: 66px;
+  height: 66px;
+  border-radius: var(--radius-tile);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-tile);
+  border: 1px solid rgba(12, 12, 12, 0.16);
+  animation: zeroCounterSpin 72s linear infinite;
+  color: #ffffff;
+}
+
+.orbit-tile svg {
+  width: 30px;
+  height: 30px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.tile-emerald { background: var(--tile-emerald); }
+.tile-cobalt { background: var(--tile-cobalt); }
+.tile-vermilion { background: var(--tile-vermilion); }
+.tile-amber { background: var(--tile-amber); }
+.tile-sky { background: var(--tile-sky); }
+.tile-crimson { background: var(--tile-crimson); }
+
+/* Positions along the outer spiral arms (leaving center wide open) */
+.pos-1 { left: 43%; top: 24%; }
+.pos-2 { left: 73%; top: 31%; }
+.pos-3 { left: 77%; top: 56%; }
+.pos-4 { left: 67%; top: 74%; }
+.pos-5 { left: 32%; top: 73%; }
+.pos-6 { left: 23%; top: 47%; }
+
+/* Flush drafting-paper service cells */
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 32px 28px;
+  background: var(--bg-surface);
+  transition: background var(--transition);
+}
+
+.card:hover {
+  background: var(--bg-subtle);
+}
+
+.card-num {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+}
+
+.card-title {
+  font-size: 1.08rem;
+  margin-bottom: 10px;
+  color: var(--text-primary);
+}
+
+.card-desc {
+  font-size: 0.91rem;
+  color: var(--text-secondary);
+  margin-bottom: 24px;
+  flex: 1;
+}
+
+.card-outcome {
+  padding-top: 14px;
+  min-height: 54px;
+  border-top: 1px solid var(--border-hairline);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+html[dir="rtl"] .card-outcome {
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+}
