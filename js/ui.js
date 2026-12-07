@@ -98,13 +98,6 @@
     });
 
     rotor.appendChild(svg);
-
-    // Mount 6 unique monochrome drafting tiles on the spiral arms (counter-rotating upright)
-    services.slice(0, 6).forEach((svc, idx) => {
-      const tile = el('div', `orbit-tile pos-${idx + 1}`);
-      tile.appendChild(buildIconSvg(svc.icon));
-      rotor.appendChild(tile);
-    });
   }
 
   function renderStaticStrings(dict) {

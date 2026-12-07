@@ -38,7 +38,39 @@
   };
 
   function init() {
+    if ('scrollRestoration' in window.history) {
+      window.history.scrollRestoration = 'manual';
+    }
+    if (window.location.hash) {
+      window.history.replaceState(null, '', window.location.pathname + window.location.search);
+    }
+    window.scrollTo({ top: 0, behavior: 'instant' });
+
     app.ui.renderAll(handlers);
+    if (app.particles) {
+      app.particles.init();
+    }
+
+    // Reveal hero only after initial text and webfont are ready to prevent layout/font flicker
+    const heroCenter = document.querySelector('.hero-center');
+    if (heroCenter) {
+      let revealed = false;
+      function revealHero() {
+        if (revealed) {
+          return;
+        }
+        revealed = true;
+        window.requestAnimationFrame(() => {
+          heroCenter.classList.add('is-ready');
+        });
+      }
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(revealHero);
+        window.setTimeout(revealHero, 350);
+      } else {
+        revealHero();
+      }
+    }
 
     document.getElementById('langToggle').addEventListener('click', () => {
       setLang(state.lang === 'en' ? 'ar' : 'en');

@@ -1,12 +1,16 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="ar" dir="rtl">
+
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:;" />
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:;" />
   <title>ZeroLab</title>
-  <meta name="description" content="ZeroLab — Academic research writing, natural human rewriting, pre-submission manuscript review, and verified citation formatting in English and Arabic." />
-  <meta name="keywords" content="ZeroLab, academic research writing, natural human rewriting, pre-submission review, citation verification, manuscript formatting, كتابة البحوث العلمية, إعادة الصياغة بأسلوب بشري, مراجعة الأبحاث, تدقيق المراجع" />
+  <meta name="description"
+    content="ZeroLab — Academic research writing, natural human rewriting, pre-submission manuscript review, and verified citation formatting in English and Arabic." />
+  <meta name="keywords"
+    content="ZeroLab, academic research writing, natural human rewriting, pre-submission review, citation verification, manuscript formatting, كتابة البحوث العلمية, إعادة الصياغة بأسلوب بشري, مراجعة الأبحاث, تدقيق المراجع" />
   <meta name="author" content="ZeroLab" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#0a0a0c" />
@@ -15,20 +19,24 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="ZeroLab" />
   <meta property="og:title" content="ZeroLab" />
-  <meta property="og:description" content="Academic research writing, natural human rewriting, and publication-ready manuscript review in English and Arabic." />
+  <meta property="og:description"
+    content="Academic research writing, natural human rewriting, and publication-ready manuscript review in English and Arabic." />
   <meta property="og:url" content="https://zerolab.agency/" />
   <meta property="og:image" content="https://zerolab.agency/logo.png" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:locale:alternate" content="ar_AR" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="ZeroLab" />
-  <meta name="twitter:description" content="Academic research writing, natural human rewriting, and publication-ready manuscript review in English and Arabic." />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ZeroLab","url":"https://zerolab.agency","email":"contact@zerolab.agency","sameAs":["https://instagram.com/zerolabx"],"description":"Academic research writing, natural human rewriting, pre-submission review, and citation verification in English and Arabic."}</script>
+  <meta name="twitter:description"
+    content="Academic research writing, natural human rewriting, and publication-ready manuscript review in English and Arabic." />
+  <script
+    type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ZeroLab","url":"https://zerolab.agency","email":"contact@zerolab.agency","sameAs":["https://instagram.com/zerolabx"],"description":"Academic research writing, natural human rewriting, pre-submission review, and citation verification in English and Arabic."}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&display=swap" />
   <link rel="stylesheet" href="./css/style.css" />
 </head>
+
 <body>
   <header class="site-header">
     <div class="nav-bar">
@@ -40,13 +48,15 @@
         <span>ZEROLAB</span>
       </a>
       <div class="nav-actions">
-        <a class="btn-nav-icon" href="mailto:contact@zerolab.agency" aria-label="Email ZeroLab" title="contact@zerolab.agency">
+        <a class="btn-nav-icon" href="mailto:contact@zerolab.agency" aria-label="Email ZeroLab"
+          title="contact@zerolab.agency">
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <rect x="2" y="4" width="20" height="16" rx="2"></rect>
             <path d="m22 7-10 6L2 7"></path>
           </svg>
         </a>
-        <a class="btn-nav-icon" href="https://instagram.com/zerolabx" target="_blank" rel="noopener noreferrer" aria-label="ZeroLab on Instagram" title="@zerolabx">
+        <a class="btn-nav-icon" href="https://instagram.com/zerolabx" target="_blank" rel="noopener noreferrer"
+          aria-label="ZeroLab on Instagram" title="@zerolabx">
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
             <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
@@ -64,17 +74,23 @@
       <div class="spiral-stage" aria-hidden="true">
         <div class="spiral-rotor" id="spiralRotor"></div>
       </div>
+      <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
 
       <div class="hero-center">
         <h1 class="hero-wordmark">ZEROLAB</h1>
-        <p class="hero-subtitle" data-i18n="heroSubtitle">Capable academic craft.</p>
-        <p class="hero-lead" data-i18n="heroLead">ZeroLab writes original academic research, refines drafts into natural human prose, verifies citations, and delivers publication-ready manuscripts.</p>
+        <p class="hero-subtitle" data-i18n="heroSubtitle">Academic research, written and refined.</p>
+        <p class="hero-lead" data-i18n="heroLead">ZeroLab writes original academic research, refines drafts into natural
+          human prose, verifies citations, and delivers publication-ready manuscripts.</p>
         <div class="hero-cta-row">
           <a class="btn btn-primary" href="#scope" data-i18n="heroCtaPrimary">Build a Research Brief</a>
           <a class="btn btn-secondary" href="#services" data-i18n="heroCtaSecondary">Explore Services</a>
         </div>
         <div class="hero-specs" data-i18n="heroSpecs">ENGLISH · ARABIC · CONFIDENTIAL · PUBLICATION-READY</div>
       </div>
+
+      <a class="hero-scroll-cue" href="#services" aria-label="Scroll to services">
+        <span class="hero-scroll-line" aria-hidden="true"></span>
+      </a>
     </section>
 
     <section class="section section-white" id="services">
@@ -84,7 +100,8 @@
             <span class="kicker" data-i18n="servicesKicker">Capabilities</span>
             <h2 class="section-title" data-i18n="servicesTitle">What ZeroLab delivers</h2>
           </div>
-          <p class="section-lead" data-i18n="servicesLead">High-precision academic services built for clarity, originality, and strict publication standards.</p>
+          <p class="section-lead" data-i18n="servicesLead">High-precision academic services built for clarity,
+            originality, and strict publication standards.</p>
         </div>
         <div class="grid-3" id="servicesGrid"></div>
       </div>
@@ -97,12 +114,15 @@
             <span class="kicker" data-i18n="previewKicker">Live Examples</span>
             <h2 class="section-title" data-i18n="previewTitle">See the difference in quality</h2>
           </div>
-          <p class="section-lead" data-i18n="previewLead">Switch between a natural-rewriting transformation and an interactive annotated review sample.</p>
+          <p class="section-lead" data-i18n="previewLead">Switch between a natural-rewriting transformation and an
+            interactive annotated review sample.</p>
         </div>
 
         <div class="mode-switch" role="tablist" aria-label="Preview mode">
-          <button type="button" id="modeHumanize" class="mode-btn is-active" role="tab" aria-selected="true" data-i18n="tabHumanize">Before &amp; After</button>
-          <button type="button" id="modeReview" class="mode-btn" role="tab" aria-selected="false" data-i18n="tabReview">Review Sample</button>
+          <button type="button" id="modeHumanize" class="mode-btn is-active" role="tab" aria-selected="true"
+            data-i18n="tabHumanize">Before &amp; After</button>
+          <button type="button" id="modeReview" class="mode-btn" role="tab" aria-selected="false"
+            data-i18n="tabReview">Review Sample</button>
         </div>
 
         <div id="humanizeView" class="diff-grid"></div>
@@ -127,7 +147,8 @@
             <span class="kicker" data-i18n="scopeKicker">Research Brief Builder</span>
             <h2 class="section-title" data-i18n="scopeTitle">Select what your paper needs</h2>
           </div>
-          <p class="section-lead" data-i18n="scopeLead">Pick the services you need and copy a clean summary brief to send directly to ZeroLab.</p>
+          <p class="section-lead" data-i18n="scopeLead">Pick the services you need and copy a clean summary brief to
+            send directly to ZeroLab.</p>
         </div>
         <div class="scope-grid">
           <div class="check-list" id="scopeChecklist"></div>
@@ -136,8 +157,10 @@
             <div class="summary-meta" id="summaryMeta"></div>
             <ul class="summary-list" id="summaryList"></ul>
             <div class="summary-actions">
-              <button type="button" id="copyBriefBtn" class="btn btn-inverse" data-i18n="copyBriefBtn">Copy Research Brief</button>
-              <a id="emailBriefLink" class="btn btn-secondary" href="mailto:contact@zerolab.agency" data-i18n="emailBriefBtn">Send via Email</a>
+              <button type="button" id="copyBriefBtn" class="btn btn-inverse" data-i18n="copyBriefBtn">Copy Research
+                Brief</button>
+              <a id="emailBriefLink" class="btn btn-secondary" href="mailto:contact@zerolab.agency"
+                data-i18n="emailBriefBtn">Send via Email</a>
             </div>
             <div class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></div>
           </div>
@@ -152,7 +175,8 @@
             <span class="kicker" data-i18n="faqKicker">Questions</span>
             <h2 class="section-title" data-i18n="faqTitle">Common questions</h2>
           </div>
-          <p class="section-lead" data-i18n="faqLead">Direct answers on accepted file formats, confidentiality, turnaround, and revisions.</p>
+          <p class="section-lead" data-i18n="faqLead">Direct answers on accepted file formats, confidentiality,
+            turnaround, and revisions.</p>
         </div>
         <div class="faq-list" id="faqList"></div>
       </div>
@@ -170,7 +194,8 @@
             </svg>
             <span>ZEROLAB</span>
           </a>
-          <p class="footer-desc" data-i18n="footerDesc">Academic research writing, natural human rewriting, and publication-ready review in English and Arabic.</p>
+          <p class="footer-desc" data-i18n="footerDesc">Academic research writing, natural human rewriting, and
+            publication-ready review in English and Arabic.</p>
         </div>
 
         <div class="footer-col">
@@ -196,7 +221,8 @@
               </a>
             </li>
             <li>
-              <a class="footer-contact-link" href="https://instagram.com/zerolabx" target="_blank" rel="noopener noreferrer">
+              <a class="footer-contact-link" href="https://instagram.com/zerolabx" target="_blank"
+                rel="noopener noreferrer">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
                   <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
@@ -217,7 +243,8 @@
   </footer>
 
   <nav class="ruler-markers" id="rulerMarkers" aria-label="Jump to section"></nav>
-  <aside class="ruler-scrollbar" id="rulerScrollbar" role="scrollbar" aria-controls="top" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Page position">
+  <aside class="ruler-scrollbar" id="rulerScrollbar" role="scrollbar" aria-controls="top" aria-orientation="vertical"
+    aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Page position">
     <div class="ruler-backdrop" aria-hidden="true"></div>
     <div class="ruler-track" id="rulerTrack" aria-hidden="true"></div>
     <div class="ruler-thumb" id="rulerThumb" aria-hidden="true"></div>
@@ -229,7 +256,9 @@
 
   <script defer src="./js/state.js"></script>
   <script defer src="./js/content.js"></script>
+  <script defer src="./js/particles.js"></script>
   <script defer src="./js/ui.js"></script>
   <script defer src="./js/main.js"></script>
 </body>
+
 </html>
