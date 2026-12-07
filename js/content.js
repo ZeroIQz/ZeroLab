@@ -7,12 +7,12 @@
       strings: {
         navServices: 'Services',
         navPreview: 'Before & After',
-        navScope: 'Start a Project',
+        navScope: 'Start Your Paper',
         navFaq: 'FAQ',
         navCta: 'Request Brief',
         heroSubtitle: 'Academic research, written and refined.',
         heroLead: 'ZeroLab writes original academic research, transforms stiff drafts into natural human prose, verifies every citation, and delivers publication-ready manuscripts.',
-        heroCtaPrimary: 'Build a Project Brief',
+        heroCtaPrimary: 'Build a Research Brief',
         heroCtaSecondary: 'Explore Services',
         heroSpecs: 'ENGLISH · ARABIC · CONFIDENTIAL · PUBLICATION-READY',
         servicesKicker: 'Capabilities',
@@ -24,11 +24,11 @@
         tabHumanize: 'Before & After',
         tabReview: 'Review Sample',
         sheetMeta: 'Sample Excerpt — Manuscript_Draft.docx',
-        scopeKicker: 'Project Brief Builder',
-        scopeTitle: 'Select what your project needs',
+        scopeKicker: 'Research Brief Builder',
+        scopeTitle: 'Select what your paper needs',
         scopeLead: 'Pick the services you need and copy a clean summary brief to send directly to ZeroLab.',
         summaryHeading: 'Selected Deliverables',
-        copyBriefBtn: 'Copy Project Brief',
+        copyBriefBtn: 'Copy Research Brief',
         emailBriefBtn: 'Send via Email',
         faqKicker: 'Questions',
         faqTitle: 'Common questions',
@@ -126,8 +126,8 @@
           a: 'ZeroLab works across medical, engineering, computer science, business, education, and humanities research.'
         },
         {
-          q: 'How do I start a project?',
-          a: 'Select the services you need in the Project Brief Builder above and click Copy Project Brief or Send via Email to contact@zerolab.agency, or message @zerolabx on Instagram.'
+          q: 'How do I submit my paper?',
+          a: 'Select the services you need in the Research Brief Builder above and click Copy Research Brief or Send via Email to contact@zerolab.agency, or message @zerolabx on Instagram.'
         }
       ],
       excerptParagraphs: [
@@ -178,7 +178,7 @@
       },
       emptySelection: 'Select at least one service on the left to build your brief.',
       selectedCountLabel: (n) => `${n} service${n === 1 ? '' : 's'} selected`,
-      copiedMsg: 'Project brief copied to clipboard.',
+      copiedMsg: 'Research brief copied to clipboard.',
       copyFailedMsg: 'Clipboard unavailable in this browser context.'
     },
     ar: {
@@ -187,12 +187,12 @@
       strings: {
         navServices: 'الخدمات',
         navPreview: 'قبل وبعد',
-        navScope: 'ابدأ مشروعك',
+        navScope: 'ابدأ بحثك',
         navFaq: 'الأسئلة',
         navCta: 'اطلب خدمة',
         heroSubtitle: 'بحوث علمية، مصاغة ومدققة بإتقان.',
         heroLead: 'يقدم ZeroLab إعداد وكتابة البحوث العلمية، وإعادة الصياغة بأسلوب بشري طبيعي، وتدقيق المراجع وتنسيق الملفات بأعلى معايير النشر.',
-        heroCtaPrimary: 'جهّز ملخص مشروعك',
+        heroCtaPrimary: 'جهّز طلب بحثك',
         heroCtaSecondary: 'استعرض الخدمات',
         heroSpecs: 'العربية والإنجليزية · سرية تامة · جاهزية للنشر',
         servicesKicker: 'القدرات',
@@ -204,11 +204,11 @@
         tabHumanize: 'قبل وبعد',
         tabReview: 'نموذج التقرير',
         sheetMeta: 'مقتطف تجريبي — Manuscript_Draft.docx',
-        scopeKicker: 'منشئ ملخص المشروع',
-        scopeTitle: 'اختر ما يحتاجه مشروعك',
+        scopeKicker: 'تجهيز طلب البحث',
+        scopeTitle: 'اختر ما يحتاجه بحثك',
         scopeLead: 'حدد الخدمات المطلوبة وانسخ ملخصاً منظماً لمشاركته مباشرة مع ZeroLab.',
         summaryHeading: 'الخدمات المختارة',
-        copyBriefBtn: 'نسخ ملخص المشروع',
+        copyBriefBtn: 'نسخ طلب البحث',
         emailBriefBtn: 'إرسال عبر البريد الإلكتروني',
         faqKicker: 'الأسئلة الشائعة',
         faqTitle: 'إجابات سريعة قبل البدء',
@@ -307,7 +307,7 @@
         },
         {
           q: 'كيف أبدأ طلبي مع ZeroLab؟',
-          a: 'اختر الخدمات المطلوبة في منشئ ملخص المشروع أعلاه ثم اضغط على نسخ الملخص أو الإرسال عبر البريد إلى contact@zerolab.agency أو راسلنا على إنستغرام @zerolabx.'
+          a: 'اختر الخدمات المطلوبة في قسم تجهيز طلب البحث أعلاه ثم اضغط على نسخ طلب البحث أو الإرسال عبر البريد إلى contact@zerolab.agency أو راسلنا على إنستغرام @zerolabx.'
         }
       ],
       excerptParagraphs: [
@@ -356,9 +356,9 @@
           fix: 'لا يحتاج أي تعديل — جاهز للتسليم كما هو.'
         }
       },
-      emptySelection: 'اختر خدمة واحدة على الأقل لتكوين ملخص المشروع.',
+      emptySelection: 'اختر خدمة واحدة على الأقل لتكوين طلب البحث.',
       selectedCountLabel: (n) => `تم اختيار ${n} خدمات`,
-      copiedMsg: 'تم نسخ ملخص المشروع إلى الحافظة.',
+      copiedMsg: 'تم نسخ طلب البحث إلى الحافظة.',
       copyFailedMsg: 'تعذر الوصول إلى الحافظة في هذا المتصفح.'
     }
   };

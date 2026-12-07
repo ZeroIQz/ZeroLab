@@ -6,7 +6,7 @@
     const dict = app.CONTENT[state.lang];
     const chosen = dict.services.filter((s) => state.selectedServices.has(s.id));
     const lines = [
-      'ZeroLab Project Brief',
+      'ZeroLab Research Brief',
       '---------------------',
       ...chosen.map((s) => `- ${s.title}`)
     ];

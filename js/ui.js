@@ -276,9 +276,9 @@
 
     const emailLink = document.getElementById('emailBriefLink');
     if (emailLink) {
-      const subject = encodeURIComponent('ZeroLab Project Brief');
+      const subject = encodeURIComponent('ZeroLab Research Brief');
       const bodyLines = selected.length > 0
-        ? ['ZeroLab Project Brief', '---------------------', ...selected.map((s) => `- ${s.title}`)]
+        ? ['ZeroLab Research Brief', '----------------------', ...selected.map((s) => `- ${s.title}`)]
         : ['Hello ZeroLab,'];
       const body = encodeURIComponent(bodyLines.join('\n'));
       emailLink.href = `mailto:contact@zerolab.agency?subject=${subject}&body=${body}`;
