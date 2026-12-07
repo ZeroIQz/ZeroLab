@@ -2,14 +2,12 @@
 (function (app) {
   const SVG_NS = 'http://www.w3.org/2000/svg';
 
-  const TILE_COLORS = ['tile-emerald', 'tile-cobalt', 'tile-vermilion', 'tile-amber', 'tile-sky', 'tile-crimson'];
-
   const ICON_PATHS = {
     pen: ['M12 20h9', 'M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z'],
     spark: ['M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z'],
-    check: ['M9 11l3 3L22 4', 'M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11'],
+    shield: ['M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z', 'M9 12l2 2 4-4'],
+    check: ['M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z', 'M14 2v6h6', 'M9 15l2 2 4-4'],
     book: ['M4 19.5A2.5 2.5 0 0 1 6.5 17H20', 'M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z'],
-    doc: ['M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z', 'M14 2v6h6', 'M8 13h8', 'M8 17h6'],
     chart: ['M18 20V10', 'M12 20V4', 'M6 20v-6']
   };
 
@@ -101,9 +99,9 @@
 
     rotor.appendChild(svg);
 
-    // Mount the 6 colorful craft tiles on the spiral arms (counter-rotating upright)
+    // Mount 6 unique monochrome drafting tiles on the spiral arms (counter-rotating upright)
     services.slice(0, 6).forEach((svc, idx) => {
-      const tile = el('div', `orbit-tile ${TILE_COLORS[idx]} pos-${idx + 1}`);
+      const tile = el('div', `orbit-tile pos-${idx + 1}`);
       tile.appendChild(buildIconSvg(svc.icon));
       rotor.appendChild(tile);
     });

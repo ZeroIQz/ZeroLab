@@ -74,7 +74,7 @@
         {
           id: 'similarity',
           num: '03',
-          icon: 'check',
+          icon: 'shield',
           title: 'Similarity Reduction & Anonymization',
           desc: 'Lower text overlap naturally while keeping scientific precision intact, and strip author traces for blind peer review.',
           deliverable: 'Outcome: Low-similarity, blind-ready file'
@@ -254,7 +254,7 @@
         {
           id: 'similarity',
           num: '03',
-          icon: 'check',
+          icon: 'shield',
           title: 'خفض نسبة الاستلال وإخفاء الهوية',
           desc: 'تقليل التشابه النصي بأسلوب طبيعي مع الحفاظ على المعنى العلمي، وتجهيز الملفات للتحكيم الأعمى بدون أي بيانات تعريفية.',
           deliverable: 'النتيجة: ملف منخفض الاستلال وجاهز للتحكيم'
