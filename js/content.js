@@ -48,7 +48,7 @@
         beforeLabel: 'Original AI Draft',
         beforePill: 'Before',
         beforeText: 'In the rapidly evolving landscape of modern healthcare, it is important to note that machine learning algorithms play a pivotal role in transforming clinical outcomes. Not only do these models enhance diagnostic speed, but they also serve as a testament to technological innovation across hospitals.',
-        beforeNote: 'Reads repetitive, padded with filler phrasing, and lacks concrete academic voice.',
+        beforeNote: 'Initial draft before rewriting and refinement.',
         afterLabel: 'ZeroLab Natural Rewrite',
         afterPill: 'After',
         afterText: 'Machine learning models now support clinicians in earlier risk detection and faster triage across hospital wards. When trained on clean patient records, these systems reduce diagnostic delays while keeping final clinical decisions with the care team.',
@@ -111,7 +111,7 @@
         },
         {
           q: 'Does natural human rewriting work for both English and Arabic drafts?',
-          a: 'Yes. ZeroLab refines manuscripts in both English and Arabic, removing AI phrasing and filler while keeping formal academic tone.'
+          a: 'Yes. ZeroLab refines manuscripts in both English and Arabic so they read naturally while preserving formal academic tone.'
         },
         {
           q: 'What file formats can I send?',
@@ -228,7 +228,7 @@
         beforeLabel: 'المسودة الأصلية (ذكاء اصطناعي)',
         beforePill: 'قبل',
         beforeText: 'في المشهد سريع التطور للرعاية الصحية الحديثة، من الجدير بالذكر أن خوارزميات تعلم الآلة تلعب دوراً محورياً في تحويل النتائج السريرية. فهي لا تعزز سرعة التشخيص فحسب، بل تشكل أيضاً شهادة حقيقية على الابتكار التكنولوجي داخل المستشفيات.',
-        beforeNote: 'عبارات مكررة وحشو إنشائي يضعف الرصانة الأكاديمية ويظهر طابع الذكاء الاصطناعي.',
+        beforeNote: 'مسودة أولية قبل إعادة الصياغة والمراجعة.',
         afterLabel: 'صياغة ZeroLab الطبيعية',
         afterPill: 'بعد',
         afterText: 'تساعد نماذج تعلم الآلة الأطباء اليوم على رصد المخاطر مبكراً وتسريع فرز الحالات داخل أقسام المستشفى. وعند تدريبها على سجلات سريرية دقيقة، تسهم هذه الأنظمة في تقليل تأخر التشخيص مع بقاء القرار الطبي النهائي بيد الفريق المعالج.',
@@ -291,7 +291,7 @@
         },
         {
           q: 'هل تتوفر إعادة الصياغة بأسلوب بشري للبحوث العربية والإنجليزية؟',
-          a: 'نعم، نعيد صياغة المسودات باللغتين العربية والإنجليزية لإزالة طابع الذكاء الاصطناعي والحشو الإنشائي مع الحفاظ على الرصانة الأكاديمية.'
+          a: 'نعم، نعيد صياغة المسودات باللغتين العربية والإنجليزية لتقرأ بأسلوب أكاديمي طبيعي وسلس مع الحفاظ على الرصانة العلمية.'
         },
         {
           q: 'ما صيغ الملفات التي يمكنني إرسالها؟',
