@@ -8,6 +8,7 @@
         navServices: 'Services',
         navPreview: 'Before & After',
         navScope: 'Start a Project',
+        navFaq: 'FAQ',
         navCta: 'Request Brief',
         heroSubtitle: 'Academic research, written and refined.',
         heroLead: 'ZeroLab writes original academic research, transforms stiff drafts into natural human prose, verifies every citation, and delivers publication-ready manuscripts.',
@@ -20,8 +21,8 @@
         previewKicker: 'Live Examples',
         previewTitle: 'See the difference in quality',
         previewLead: 'Switch between a natural-rewriting transformation and an interactive annotated review sample.',
-        tabHumanize: 'Before & After Rewriting',
-        tabReview: 'Review Report Sample',
+        tabHumanize: 'Before & After',
+        tabReview: 'Review Sample',
         sheetMeta: 'Sample Excerpt — Manuscript_Draft.docx',
         scopeKicker: 'Project Brief Builder',
         scopeTitle: 'Select what your project needs',
@@ -29,6 +30,9 @@
         summaryHeading: 'Selected Deliverables',
         copyBriefBtn: 'Copy Project Brief',
         emailBriefBtn: 'Send via Email',
+        faqKicker: 'Questions',
+        faqTitle: 'Common questions',
+        faqLead: 'Direct answers on accepted file formats, confidentiality, turnaround, and revisions.',
         footerDesc: 'Academic research writing, natural human rewriting, and publication-ready review in English and Arabic.',
         footerNavTitle: 'Navigation',
         footerContactTitle: 'Contact',
@@ -41,7 +45,7 @@
         { value: 'EN / AR', label: 'Bilingual research deliverables' }
       ],
       humanizeSample: {
-        beforeLabel: 'Original Mechanical Draft',
+        beforeLabel: 'Original AI Draft',
         beforePill: 'Before',
         beforeText: 'In the rapidly evolving landscape of modern healthcare, it is important to note that machine learning algorithms play a pivotal role in transforming clinical outcomes. Not only do these models enhance diagnostic speed, but they also serve as a testament to technological innovation across hospitals.',
         beforeNote: 'Reads repetitive, padded with filler phrasing, and lacks concrete academic voice.',
@@ -57,39 +61,39 @@
           icon: 'pen',
           title: 'Academic Research Writing',
           desc: 'Complete, well-structured research papers and studies written from scratch across all disciplines with accurate sourcing.',
-          deliverable: 'Outcome: Original, submission-ready research paper'
+          deliverable: 'Outcome: Original, submission-ready paper'
         },
         {
           id: 'humanize',
           num: '02',
           icon: 'spark',
           title: 'Natural Human Rewriting & Polishing',
-          desc: 'Transform stiff or mechanical drafts into clear, authentic academic writing that reads naturally without altering your meaning or data.',
+          desc: 'Transform stiff or AI drafts into clear, authentic academic writing that reads naturally without altering your meaning or data.',
           deliverable: 'Outcome: Natural, publication-ready prose'
         },
         {
-          id: 'audit',
+          id: 'similarity',
           num: '03',
           icon: 'check',
-          title: 'Pre-Submission Review & Visual Reports',
+          title: 'Similarity Reduction & Anonymization',
+          desc: 'Lower text overlap naturally while keeping scientific precision intact, and strip author traces for blind peer review.',
+          deliverable: 'Outcome: Low-similarity, blind-ready file'
+        },
+        {
+          id: 'audit',
+          num: '04',
+          icon: 'check',
+          title: 'Pre-Submission Review & Reports',
           desc: 'Comprehensive manuscript review paired with an easy-to-follow Arabic or English visual report highlighting every improvement needed.',
-          deliverable: 'Outcome: Clear review PDF & actionable fixes'
+          deliverable: 'Outcome: Clear review PDF & fixes'
         },
         {
           id: 'citations',
-          num: '04',
+          num: '05',
           icon: 'book',
           title: 'Reference & Citation Verification',
           desc: 'Ensure every source in your manuscript is accurate, complete, and properly formatted to match your target journal style.',
           deliverable: 'Outcome: Clean, verified bibliography'
-        },
-        {
-          id: 'formatting',
-          num: '05',
-          icon: 'doc',
-          title: 'Word Formatting & Document Assembly',
-          desc: 'Transform scattered drafts, slides, or PDFs into one clean, professionally structured Word document ready for submission.',
-          deliverable: 'Outcome: Polished .docx manuscript'
         },
         {
           id: 'simulation',
@@ -98,6 +102,32 @@
           title: 'Data Analysis, Simulations & Figures',
           desc: 'Turn your research concepts and datasets into clear experiments, reliable results, and crisp publication-grade charts.',
           deliverable: 'Outcome: Results tables & high-res figures'
+        }
+      ],
+      faqs: [
+        {
+          q: 'Will natural rewriting change my meaning, citations, or technical terms?',
+          a: 'No. Every technical term, statistic, table value, and in-text citation stays intact. Only stiff or repetitive phrasing is reshaped so the manuscript reads naturally in a clear human academic voice.'
+        },
+        {
+          q: 'Does natural human rewriting work for both English and Arabic drafts?',
+          a: 'Yes. ZeroLab refines manuscripts in both English and Arabic, removing AI phrasing and filler while keeping formal academic tone.'
+        },
+        {
+          q: 'What file formats can I send?',
+          a: 'You can send Microsoft Word (.docx), PDF, or plain text drafts. Final deliverables are returned cleanly in .docx and print-ready PDF.'
+        },
+        {
+          q: 'Is my manuscript kept private and untouched?',
+          a: 'Yes. Every file is handled strictly confidentially, never shared or published, and your original file is preserved while all edits and reports are delivered as clean new copies.'
+        },
+        {
+          q: 'Which disciplines do you cover?',
+          a: 'ZeroLab works across medical, engineering, computer science, business, education, and humanities research.'
+        },
+        {
+          q: 'How do I start a project?',
+          a: 'Select the services you need in the Project Brief Builder above and click Copy Project Brief or Send via Email to contact@zerolab.agency, or message @zerolabx on Instagram.'
         }
       ],
       excerptParagraphs: [
@@ -158,6 +188,7 @@
         navServices: 'الخدمات',
         navPreview: 'قبل وبعد',
         navScope: 'ابدأ مشروعك',
+        navFaq: 'الأسئلة',
         navCta: 'اطلب خدمة',
         heroSubtitle: 'بحوث علمية، مصاغة ومدققة بإتقان.',
         heroLead: 'يقدم ZeroLab إعداد وكتابة البحوث العلمية، وإعادة الصياغة بأسلوب بشري طبيعي، وتدقيق المراجع وتنسيق الملفات بأعلى معايير النشر.',
@@ -170,8 +201,8 @@
         previewKicker: 'نماذج حية',
         previewTitle: 'شاهد الفرق في جودة الصياغة والتدقيق',
         previewLead: 'تنقل بين نموذج إعادة الصياغة الطبيعية ونموذج تقرير المراجعة التفاعلي.',
-        tabHumanize: 'قبل وبعد إعادة الصياغة',
-        tabReview: 'نموذج تقرير المراجعة',
+        tabHumanize: 'قبل وبعد',
+        tabReview: 'نموذج التقرير',
         sheetMeta: 'مقتطف تجريبي — Manuscript_Draft.docx',
         scopeKicker: 'منشئ ملخص المشروع',
         scopeTitle: 'اختر ما يحتاجه مشروعك',
@@ -179,6 +210,9 @@
         summaryHeading: 'الخدمات المختارة',
         copyBriefBtn: 'نسخ ملخص المشروع',
         emailBriefBtn: 'إرسال عبر البريد الإلكتروني',
+        faqKicker: 'الأسئلة الشائعة',
+        faqTitle: 'إجابات سريعة قبل البدء',
+        faqLead: 'تفاصيل واضحة حول صيغ الملفات والسرية والتخصصات وطريقة الطلب.',
         footerDesc: 'إعداد وكتابة البحوث العلمية، إعادة الصياغة بأسلوب بشري طبيعي، والمراجعة الأكاديمية باللغتين العربية والإنجليزية.',
         footerNavTitle: 'الأقسام',
         footerContactTitle: 'التواصل',
@@ -191,10 +225,10 @@
         { value: 'AR / EN', label: 'مخرجات بحثية بالعربية والإنجليزية' }
       ],
       humanizeSample: {
-        beforeLabel: 'المسودة الأصلية (أسلوب جامد)',
+        beforeLabel: 'المسودة الأصلية (ذكاء اصطناعي)',
         beforePill: 'قبل',
         beforeText: 'في المشهد سريع التطور للرعاية الصحية الحديثة، من الجدير بالذكر أن خوارزميات تعلم الآلة تلعب دوراً محورياً في تحويل النتائج السريرية. فهي لا تعزز سرعة التشخيص فحسب، بل تشكل أيضاً شهادة حقيقية على الابتكار التكنولوجي داخل المستشفيات.',
-        beforeNote: 'عبارات مكررة وحشو إنشائي يضعف الرصانة الأكاديمية ويظهر طابعاً آلياً.',
+        beforeNote: 'عبارات مكررة وحشو إنشائي يضعف الرصانة الأكاديمية ويظهر طابع الذكاء الاصطناعي.',
         afterLabel: 'صياغة ZeroLab الطبيعية',
         afterPill: 'بعد',
         afterText: 'تساعد نماذج تعلم الآلة الأطباء اليوم على رصد المخاطر مبكراً وتسريع فرز الحالات داخل أقسام المستشفى. وعند تدريبها على سجلات سريرية دقيقة، تسهم هذه الأنظمة في تقليل تأخر التشخيص مع بقاء القرار الطبي النهائي بيد الفريق المعالج.',
@@ -214,12 +248,20 @@
           num: '02',
           icon: 'spark',
           title: 'إعادة الصياغة بأسلوب بشري طبيعي',
-          desc: 'تحويل المسودات الجامدة أو الآلية إلى نص أكاديمي طبيعي وسلس يعكس أسلوب الباحث دون المساس بالمعنى أو الدقة العلمية.',
+          desc: 'تحويل المسودات المكتوبة بالذكاء الاصطناعي إلى نص أكاديمي طبيعي وسلس يعكس أسلوب الباحث دون المساس بالمعنى أو الدقة العلمية.',
           deliverable: 'النتيجة: نص طبيعي وسلس جاهز للنشر'
         },
         {
-          id: 'audit',
+          id: 'similarity',
           num: '03',
+          icon: 'check',
+          title: 'خفض نسبة الاستلال وإخفاء الهوية',
+          desc: 'تقليل التشابه النصي بأسلوب طبيعي مع الحفاظ على المعنى العلمي، وتجهيز الملفات للتحكيم الأعمى بدون أي بيانات تعريفية.',
+          deliverable: 'النتيجة: ملف منخفض الاستلال وجاهز للتحكيم'
+        },
+        {
+          id: 'audit',
+          num: '04',
           icon: 'check',
           title: 'مراجعة الأبحاث وتقارير التدقيق',
           desc: 'مراجعة شاملة قبل التسليم مع تقرير مرئي منظم باللغة العربية أو الإنجليزية يوضح مواضع التحسين بدقة.',
@@ -227,19 +269,11 @@
         },
         {
           id: 'citations',
-          num: '04',
+          num: '05',
           icon: 'book',
           title: 'توثيق وتدقيق المراجع',
           desc: 'ضمان دقة جميع المصادر واكتمال بياناتها وتنسيقها بشكل سليم يتوافق مع معايير المجلة أو الجامعة المستهدفة.',
           deliverable: 'النتيجة: قائمة مراجع نظيفة وموثقة'
-        },
-        {
-          id: 'formatting',
-          num: '05',
-          icon: 'doc',
-          title: 'تنسيق ملفات Word وتجميع المحتوى',
-          desc: 'تحويل المسودات المتفرقة أو العروض أو ملفات PDF إلى ملف Word واحد مرتب واحترافي جاهز للتسليم.',
-          deliverable: 'النتيجة: ملف Word منسق بالكامل'
         },
         {
           id: 'simulation',
@@ -248,6 +282,32 @@
           title: 'تحليل البيانات والمحاكاة والرسوم',
           desc: 'تحويل الأفكار البحثية والبيانات إلى تجارب دقيقة ونتائج موثوقة ورسوم بيانية عالية الجودة للنشر.',
           deliverable: 'النتيجة: جداول نتائج ورسوم عالية الدقة'
+        }
+      ],
+      faqs: [
+        {
+          q: 'هل تؤثر إعادة الصياغة الطبيعية على المعنى العلمي أو المصطلحات والمراجع؟',
+          a: 'لا إطلاقاً. تبقى جميع المصطلحات التخصصية والأرقام والجداول والاستشهادات كما هي تماماً، ويقتصر التعديل على تحويل العبارات الجامدة أو المكررة إلى صياغة أكاديمية طبيعية وسلسة.'
+        },
+        {
+          q: 'هل تتوفر إعادة الصياغة بأسلوب بشري للبحوث العربية والإنجليزية؟',
+          a: 'نعم، نعيد صياغة المسودات باللغتين العربية والإنجليزية لإزالة طابع الذكاء الاصطناعي والحشو الإنشائي مع الحفاظ على الرصانة الأكاديمية.'
+        },
+        {
+          q: 'ما صيغ الملفات التي يمكنني إرسالها؟',
+          a: 'يمكنك إرسال ملفات Word (.docx) أو PDF أو مسودات نصية، ويتم تسليم العمل النهائي في ملفات Word وPDF جاهزة للتسليم.'
+        },
+        {
+          q: 'هل تبقى ملفاتي وأبحاثي سرية تماماً؟',
+          a: 'نعم، جميع الملفات تُعامل بسرية تامة ولا تُشارك أو تُنشر إطلاقاً، كما يبقى ملفك الأصلي محفوظاً وتُسلّم التعديلات والتقارير في نسخ جديدة نظيفة.'
+        },
+        {
+          q: 'ما التخصصات التي تغطيها ZeroLab؟',
+          a: 'نعمل في التخصصات الطبية والهندسية وعلوم الحاسوب والإدارة والتربية والعلوم الإنسانية.'
+        },
+        {
+          q: 'كيف أبدأ طلبي مع ZeroLab؟',
+          a: 'اختر الخدمات المطلوبة في منشئ ملخص المشروع أعلاه ثم اضغط على نسخ الملخص أو الإرسال عبر البريد إلى contact@zerolab.agency أو راسلنا على إنستغرام @zerolabx.'
         }
       ],
       excerptParagraphs: [

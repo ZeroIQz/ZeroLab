@@ -208,6 +208,24 @@
     inspectorEl.appendChild(el('div', 'inspector-fix', f.fix));
   }
 
+  function renderFaq(dict) {
+    const list = document.getElementById('faqList');
+    if (!list) {
+      return;
+    }
+    clearNode(list);
+    dict.faqs.forEach((item, idx) => {
+      const details = document.createElement('details');
+      details.className = 'faq-item';
+      if (idx === 0) {
+        details.open = true;
+      }
+      details.appendChild(el('summary', 'faq-summary', item.q));
+      details.appendChild(el('p', 'faq-answer', item.a));
+      list.appendChild(details);
+    });
+  }
+
   function syncPreviewMode() {
     const isHumanize = app.store.state.previewMode === 'humanize';
     document.getElementById('humanizeView').classList.toggle('hidden', !isHumanize);
@@ -351,7 +369,8 @@
       { id: 'top', label: 'ZEROLAB' },
       { id: 'services', label: dict.strings.navServices },
       { id: 'preview', label: dict.strings.navPreview },
-      { id: 'scope', label: dict.strings.navScope }
+      { id: 'scope', label: dict.strings.navScope },
+      { id: 'faq', label: dict.strings.navFaq }
     ];
 
     clearNode(markersEl);
@@ -553,6 +572,7 @@
     renderReviewPreview(dict, handlers.onSelectTag);
     syncPreviewMode();
     renderScopeBuilder(dict, handlers.onToggleService);
+    renderFaq(dict);
     updateRulerPosition();
   }
 
