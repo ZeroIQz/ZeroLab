@@ -127,7 +127,7 @@
         },
         {
           q: 'How do I submit my paper?',
-          a: 'Select the services you need in the Research Brief Builder above and click Copy Research Brief or Send via Email to contact@zerolab.agency, or message @zerolabx on Instagram.'
+          a: 'Select the services you need in the Research Brief Builder above and click Copy Research Brief or Send via Email to contact@zerolab.agency, or reach us on Telegram (@zerolabx) and Instagram (@zerolabx).'
         }
       ],
       excerptParagraphs: [
@@ -307,7 +307,7 @@
         },
         {
           q: 'كيف أبدأ طلبي مع ZeroLab؟',
-          a: 'اختر الخدمات المطلوبة في قسم تجهيز طلب البحث أعلاه ثم اضغط على نسخ طلب البحث أو الإرسال عبر البريد إلى contact@zerolab.agency أو راسلنا على إنستغرام @zerolabx.'
+          a: 'اختر الخدمات المطلوبة في قسم تجهيز طلب البحث أعلاه ثم اضغط على نسخ طلب البحث أو الإرسال عبر البريد إلى contact@zerolab.agency أو عبر تليغرام وإنستغرام @zerolabx.'
         }
       ],
       excerptParagraphs: [
